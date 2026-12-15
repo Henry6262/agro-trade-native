@@ -1,5 +1,5 @@
 # Progress Report
-_Auto-generated: 2026-12-07_
+_Auto-generated: 2026-12-15_
 
 ## Issue Summary
 | Category | Count |
@@ -10,6 +10,7 @@ _Auto-generated: 2026-12-07_
 | Unlabeled | 1 |
 
 ## Recent Commits (last 15)
+- `83cf3a1` 2026-12-07 — docs: auto-update progress report [skip ci]
 - `e501f2c` 2026-11-30 — docs: auto-update progress report [skip ci]
 - `3143769` 2026-11-23 — docs: auto-update progress report [skip ci]
 - `55389aa` 2026-11-16 — docs: auto-update progress report [skip ci]
@@ -24,7 +25,6 @@ _Auto-generated: 2026-12-07_
 - `11591ee` 2026-09-14 — docs: auto-update progress report [skip ci]
 - `28997fc` 2026-09-07 — docs: auto-update progress report [skip ci]
 - `d649d9b` 2026-08-31 — docs: auto-update progress report [skip ci]
-- `5ddc163` 2026-08-24 — docs: auto-update progress report [skip ci]
 
 ## Open Issues
 - #134 investments broadcastSwap: check the Jupiter transaction before broadcastSwap() signs it [none]
